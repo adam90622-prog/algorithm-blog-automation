@@ -1,0 +1,3 @@
+from tistory_client import login_and_save_session
+
+login_and_save_session()

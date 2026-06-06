@@ -1,0 +1,33 @@
+.env
+service_account.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+*.env
+
+# Credentials / tokens
+credentials.json
+service_account.json
+token.json
+tistory_auth.json
+
+# Browser profile
+tistory_profile/
+
+# Runtime logs
+logs/
+*.log
+
+# Local data
+data/logs/
+
+# OS / editor
+.DS_Store
+.vscode/
